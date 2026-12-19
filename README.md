@@ -5,8 +5,6 @@
   </picture>
 </a>
 
-I take a business's problem, design the fix, ship it in code, and then help it find users, across web, mobile, AI and everything around them.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/services-dark.svg" />
   <img src="assets/services-light.svg" width="100%" alt="What I do. Build: Next.js, React Native and Python apps with TypeScript, React, Expo, Tailwind CSS, Node.js and Electron. AI: LLM features and agent workflows with Claude and Python. Design: Figma from wireframe to design system. Grow: SEO, analytics and ads." />
